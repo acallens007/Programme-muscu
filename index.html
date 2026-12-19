@@ -9,6 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f5f2,#0f1113);--card:light-dark(#ffffff,#1a1d21);--ink:light-dark(#14171a,#eef0ea);--mute:light-dark(#5d646b,#9aa1a8);--line:light-dark(#e2e4df,#2a2e33);--acc:#c8f031;--accink:#14171a;--dark:#15181c;--frame:light-dark(#3a4048,#8a929b);--stack:light-dark(#c9cdd2,#4a5058);--pad:#c8f031}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#f4f5f2;--card:#fff;--ink:#14171a;--mute:#5d646b;--line:#e2e4df;--frame:#3a4048;--stack:#c9cdd2}@media(prefers-color-scheme:dark){:root{--bg:#0f1113;--card:#1a1d21;--ink:#eef0ea;--mute:#9aa1a8;--line:#2a2e33;--frame:#8a929b;--stack:#4a5058}}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
